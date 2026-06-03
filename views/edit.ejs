@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<%- include("partials/header") %>
+
+
+    <body>
+        <form method="POST" action="/user/<%= id %>">
+            <div class="mb-3 row">
+                <div class="col">
+                    <label for="name" class="col-4 col-form-label">Name</label>
+                    <div class="col-8">
+                        <input type="text" class="form-control" name="name" id="name" placeholder="Name" value="<%= name %>"/>
+                    </div>
+                </div>
+                <div class="col">
+                    <label for="age" class="col-4 col-form-label">Age</label>
+                    <div class="col-8">
+                        <input type="number" class="form-control" name="age" id="age" placeholder="Age" value="<%= age %>"/>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="mb-3 row">
+                <div class="offset-sm-4 col-sm-8">
+                    <button type="submit" class="btn btn-primary">
+                        Edit
+                    </button>
+                </div>
+            </div>
+        </form>
+
+    </body>
+
+    <%- include("partials/footer") %>
+
+</html>
